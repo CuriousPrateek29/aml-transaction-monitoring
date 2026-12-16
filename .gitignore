@@ -1,0 +1,28 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Large files distributed through GitHub Releases
+*.pbix
+excel/exception_register.xlsx
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+~$*.xlsx
+*.tmp
+
+# Database credentials and backups
+.env
+.env.*
+.pgpass
+*.pgpass
+*.dump
+*.backup
+
+# Operating system files
+.DS_Store
+Thumbs.db
