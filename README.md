@@ -314,34 +314,14 @@ SQL validation screenshots are included in the screenshots directory.
 
 ```
 aml-transaction-monitoring/
-|
-|-- README.md
-|-- .gitignore
-|
-|-- data/
-|   |-- README.md
-|
-|-- sql/
-|   |-- 00_setup.sql
-|   |-- 01_data_validation.sql
-|   |-- 02_rule_analysis.sql
-|   |-- 03_exception_engine.sql
-|   |-- 04_rule_evaluation.sql
-|   |-- 04b_monitoring_improvement.sql
-|   |-- 05_excel_exception_register.sql
-|   |-- 06_powerbi_reporting.sql
-|   |-- 07_case_investigation.sql
-|   |-- 08_dashboard_validation.sql
-|   |-- 09_final_qa.sql
-|
-|-- excel/
-|   |-- exception_register.xlsx
-|
-|-- documentation/
-|   |-- findings.md
-|   |-- case_investigation_evidence.csv
-|
-|-- screenshots/
+├── data/
+├── screenshots/
+├── sql/
+├── .gitignore
+├── Findings.md
+├── README.md
+├── Releases README.md
+└── case_investigation_evidence
 ```
 
 The full Power BI report is intended for distribution through GitHub Releases due to its file size.
